@@ -1,16 +1,19 @@
 import { Component } from '@angular/core';
+import { CurrencyPipe, NgFor } from '@angular/common';
 import { SalesPerson } from './sales-person';
 
 @Component({
   selector: 'app-sales-person-list',
   standalone: true,
-  imports: [],
+  imports: [
+    CurrencyPipe,
+    NgFor
+  ],
   templateUrl: './sales-person-list.html',
   styleUrl: './sales-person-list.css',
 })
 export class SalesPersonList {
 
-  // array de objetos (igual al PDF)
   salesPersonList: SalesPerson[] = [
     new SalesPerson("Anup", "Kumar", "anup.kumar@luv2code.com", 50000),
     new SalesPerson("John", "Doe", "john.doe@luv2code.com", 40000),
